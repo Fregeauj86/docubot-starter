@@ -80,3 +80,5 @@ You will primarily work in:
 - Python 3.9+
 - A Gemini API key for LLM features (only needed for modes 1 and 3)
 - No database, no server setup, no external services besides LLM calls
+
+In this project, we built DocuBot, a small assistant that answers questions using your project docs. The main idea was learning how to ground AI answers in actual information instead of letting it guess. Students often got stuck on breaking docs into chunks, scoring relevance, and making sure the bot says “I don’t know” when it can’t find an answer. AI helped a lot by suggesting code snippets, giving ideas for scoring, and refactoring logic—but it could also be misleading when it sounded confident about something not actually in the docs. One way to guide a student without giving the answer is to ask them to explain why a particular snippet was chosen or why a score is high or low. Overall, the project shows how combining retrieval with AI generation makes answers more reliable and trustworthy.
